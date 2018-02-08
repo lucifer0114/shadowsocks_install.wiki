@@ -4,3 +4,4 @@
 * chmod +x shadowsocks-all.sh<br>
 * ./shadowsocks-all.sh 2>&1 | tee shadowsocks-all.log
 Just in case of EMERGENCY.
+Supported system: CentOS 6+，Debian 7+，Ubuntu 12+.
